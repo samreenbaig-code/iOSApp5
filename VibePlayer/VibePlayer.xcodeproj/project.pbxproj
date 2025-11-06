@@ -1,0 +1,643 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F050C3872EBCD31100EABD21 /* VibePlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3862EBCD31100EABD21 /* VibePlayerApp.swift */; };
+		F050C38B2EBCD31300EABD21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F050C38A2EBCD31300EABD21 /* Assets.xcassets */; };
+		F050C38E2EBCD31300EABD21 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F050C38D2EBCD31300EABD21 /* Preview Assets.xcassets */; };
+		F050C3982EBCD31300EABD21 /* VibePlayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3972EBCD31300EABD21 /* VibePlayerTests.swift */; };
+		F050C3A22EBCD31300EABD21 /* VibePlayerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3A12EBCD31300EABD21 /* VibePlayerUITests.swift */; };
+		F050C3A42EBCD31300EABD21 /* VibePlayerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3A32EBCD31300EABD21 /* VibePlayerUITestsLaunchTests.swift */; };
+		F050C3B22EBCD37B00EABD21 /* VideoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3B12EBCD37B00EABD21 /* VideoItem.swift */; };
+		F050C3B52EBCD39C00EABD21 /* VideoLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3B42EBCD39C00EABD21 /* VideoLibrary.swift */; };
+		F050C3B72EBCD3AA00EABD21 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3B62EBCD3AA00EABD21 /* SettingsStore.swift */; };
+		F050C3B92EBCD3B700EABD21 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3B82EBCD3B700EABD21 /* NotificationService.swift */; };
+		F050C3BC2EBCD3D900EABD21 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3BB2EBCD3D900EABD21 /* ContentView.swift */; };
+		F050C3BE2EBCD3E800EABD21 /* VideoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3BD2EBCD3E800EABD21 /* VideoListView.swift */; };
+		F050C3C02EBCD3FC00EABD21 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3BF2EBCD3FC00EABD21 /* VideoPlayerView.swift */; };
+		F050C3C22EBCD40D00EABD21 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3C12EBCD40D00EABD21 /* SettingsView.swift */; };
+		F050C3C42EBCD41E00EABD21 /* NotificationDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050C3C32EBCD41E00EABD21 /* NotificationDemoView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F050C3942EBCD31300EABD21 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F050C37B2EBCD31100EABD21 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F050C3822EBCD31100EABD21;
+			remoteInfo = VibePlayer;
+		};
+		F050C39E2EBCD31300EABD21 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F050C37B2EBCD31100EABD21 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F050C3822EBCD31100EABD21;
+			remoteInfo = VibePlayer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F050C3832EBCD31100EABD21 /* VibePlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VibePlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F050C3862EBCD31100EABD21 /* VibePlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibePlayerApp.swift; sourceTree = "<group>"; };
+		F050C38A2EBCD31300EABD21 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F050C38D2EBCD31300EABD21 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F050C3932EBCD31300EABD21 /* VibePlayerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VibePlayerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F050C3972EBCD31300EABD21 /* VibePlayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibePlayerTests.swift; sourceTree = "<group>"; };
+		F050C39D2EBCD31300EABD21 /* VibePlayerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VibePlayerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F050C3A12EBCD31300EABD21 /* VibePlayerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibePlayerUITests.swift; sourceTree = "<group>"; };
+		F050C3A32EBCD31300EABD21 /* VibePlayerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VibePlayerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F050C3B12EBCD37B00EABD21 /* VideoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoItem.swift; sourceTree = "<group>"; };
+		F050C3B42EBCD39C00EABD21 /* VideoLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoLibrary.swift; sourceTree = "<group>"; };
+		F050C3B62EBCD3AA00EABD21 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		F050C3B82EBCD3B700EABD21 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		F050C3BB2EBCD3D900EABD21 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F050C3BD2EBCD3E800EABD21 /* VideoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoListView.swift; sourceTree = "<group>"; };
+		F050C3BF2EBCD3FC00EABD21 /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
+		F050C3C12EBCD40D00EABD21 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F050C3C32EBCD41E00EABD21 /* NotificationDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDemoView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F050C3802EBCD31100EABD21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F050C3902EBCD31300EABD21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F050C39A2EBCD31300EABD21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F050C37A2EBCD31100EABD21 = {
+			isa = PBXGroup;
+			children = (
+				F050C3852EBCD31100EABD21 /* VibePlayer */,
+				F050C3962EBCD31300EABD21 /* VibePlayerTests */,
+				F050C3A02EBCD31300EABD21 /* VibePlayerUITests */,
+				F050C3842EBCD31100EABD21 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F050C3842EBCD31100EABD21 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3832EBCD31100EABD21 /* VibePlayer.app */,
+				F050C3932EBCD31300EABD21 /* VibePlayerTests.xctest */,
+				F050C39D2EBCD31300EABD21 /* VibePlayerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F050C3852EBCD31100EABD21 /* VibePlayer */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3BA2EBCD3C200EABD21 /* Views */,
+				F050C3B32EBCD38900EABD21 /* Services */,
+				F050C3B02EBCD35E00EABD21 /* Models */,
+				F050C3862EBCD31100EABD21 /* VibePlayerApp.swift */,
+				F050C38A2EBCD31300EABD21 /* Assets.xcassets */,
+				F050C38C2EBCD31300EABD21 /* Preview Content */,
+			);
+			path = VibePlayer;
+			sourceTree = "<group>";
+		};
+		F050C38C2EBCD31300EABD21 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F050C38D2EBCD31300EABD21 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F050C3962EBCD31300EABD21 /* VibePlayerTests */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3972EBCD31300EABD21 /* VibePlayerTests.swift */,
+			);
+			path = VibePlayerTests;
+			sourceTree = "<group>";
+		};
+		F050C3A02EBCD31300EABD21 /* VibePlayerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3A12EBCD31300EABD21 /* VibePlayerUITests.swift */,
+				F050C3A32EBCD31300EABD21 /* VibePlayerUITestsLaunchTests.swift */,
+			);
+			path = VibePlayerUITests;
+			sourceTree = "<group>";
+		};
+		F050C3B02EBCD35E00EABD21 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3B12EBCD37B00EABD21 /* VideoItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F050C3B32EBCD38900EABD21 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3B42EBCD39C00EABD21 /* VideoLibrary.swift */,
+				F050C3B62EBCD3AA00EABD21 /* SettingsStore.swift */,
+				F050C3B82EBCD3B700EABD21 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F050C3BA2EBCD3C200EABD21 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F050C3BB2EBCD3D900EABD21 /* ContentView.swift */,
+				F050C3BD2EBCD3E800EABD21 /* VideoListView.swift */,
+				F050C3BF2EBCD3FC00EABD21 /* VideoPlayerView.swift */,
+				F050C3C12EBCD40D00EABD21 /* SettingsView.swift */,
+				F050C3C32EBCD41E00EABD21 /* NotificationDemoView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F050C3822EBCD31100EABD21 /* VibePlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F050C3A72EBCD31300EABD21 /* Build configuration list for PBXNativeTarget "VibePlayer" */;
+			buildPhases = (
+				F050C37F2EBCD31100EABD21 /* Sources */,
+				F050C3802EBCD31100EABD21 /* Frameworks */,
+				F050C3812EBCD31100EABD21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VibePlayer;
+			productName = VibePlayer;
+			productReference = F050C3832EBCD31100EABD21 /* VibePlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F050C3922EBCD31300EABD21 /* VibePlayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F050C3AA2EBCD31300EABD21 /* Build configuration list for PBXNativeTarget "VibePlayerTests" */;
+			buildPhases = (
+				F050C38F2EBCD31300EABD21 /* Sources */,
+				F050C3902EBCD31300EABD21 /* Frameworks */,
+				F050C3912EBCD31300EABD21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F050C3952EBCD31300EABD21 /* PBXTargetDependency */,
+			);
+			name = VibePlayerTests;
+			productName = VibePlayerTests;
+			productReference = F050C3932EBCD31300EABD21 /* VibePlayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F050C39C2EBCD31300EABD21 /* VibePlayerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F050C3AD2EBCD31300EABD21 /* Build configuration list for PBXNativeTarget "VibePlayerUITests" */;
+			buildPhases = (
+				F050C3992EBCD31300EABD21 /* Sources */,
+				F050C39A2EBCD31300EABD21 /* Frameworks */,
+				F050C39B2EBCD31300EABD21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F050C39F2EBCD31300EABD21 /* PBXTargetDependency */,
+			);
+			name = VibePlayerUITests;
+			productName = VibePlayerUITests;
+			productReference = F050C39D2EBCD31300EABD21 /* VibePlayerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F050C37B2EBCD31100EABD21 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					F050C3822EBCD31100EABD21 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					F050C3922EBCD31300EABD21 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F050C3822EBCD31100EABD21;
+					};
+					F050C39C2EBCD31300EABD21 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F050C3822EBCD31100EABD21;
+					};
+				};
+			};
+			buildConfigurationList = F050C37E2EBCD31100EABD21 /* Build configuration list for PBXProject "VibePlayer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F050C37A2EBCD31100EABD21;
+			productRefGroup = F050C3842EBCD31100EABD21 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F050C3822EBCD31100EABD21 /* VibePlayer */,
+				F050C3922EBCD31300EABD21 /* VibePlayerTests */,
+				F050C39C2EBCD31300EABD21 /* VibePlayerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F050C3812EBCD31100EABD21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F050C38E2EBCD31300EABD21 /* Preview Assets.xcassets in Resources */,
+				F050C38B2EBCD31300EABD21 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F050C3912EBCD31300EABD21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F050C39B2EBCD31300EABD21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F050C37F2EBCD31100EABD21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F050C3B22EBCD37B00EABD21 /* VideoItem.swift in Sources */,
+				F050C3B52EBCD39C00EABD21 /* VideoLibrary.swift in Sources */,
+				F050C3BC2EBCD3D900EABD21 /* ContentView.swift in Sources */,
+				F050C3BE2EBCD3E800EABD21 /* VideoListView.swift in Sources */,
+				F050C3C22EBCD40D00EABD21 /* SettingsView.swift in Sources */,
+				F050C3C42EBCD41E00EABD21 /* NotificationDemoView.swift in Sources */,
+				F050C3C02EBCD3FC00EABD21 /* VideoPlayerView.swift in Sources */,
+				F050C3B72EBCD3AA00EABD21 /* SettingsStore.swift in Sources */,
+				F050C3B92EBCD3B700EABD21 /* NotificationService.swift in Sources */,
+				F050C3872EBCD31100EABD21 /* VibePlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F050C38F2EBCD31300EABD21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F050C3982EBCD31300EABD21 /* VibePlayerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F050C3992EBCD31300EABD21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F050C3A22EBCD31300EABD21 /* VibePlayerUITests.swift in Sources */,
+				F050C3A42EBCD31300EABD21 /* VibePlayerUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F050C3952EBCD31300EABD21 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F050C3822EBCD31100EABD21 /* VibePlayer */;
+			targetProxy = F050C3942EBCD31300EABD21 /* PBXContainerItemProxy */;
+		};
+		F050C39F2EBCD31300EABD21 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F050C3822EBCD31100EABD21 /* VibePlayer */;
+			targetProxy = F050C39E2EBCD31300EABD21 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F050C3A52EBCD31300EABD21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F050C3A62EBCD31300EABD21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F050C3A82EBCD31300EABD21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"VibePlayer/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreenbaig.VibePlayer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F050C3A92EBCD31300EABD21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"VibePlayer/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreenbaig.VibePlayer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F050C3AB2EBCD31300EABD21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreenbaig.VibePlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VibePlayer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VibePlayer";
+			};
+			name = Debug;
+		};
+		F050C3AC2EBCD31300EABD21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreenbaig.VibePlayerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VibePlayer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VibePlayer";
+			};
+			name = Release;
+		};
+		F050C3AE2EBCD31300EABD21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreenbaig.VibePlayerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = VibePlayer;
+			};
+			name = Debug;
+		};
+		F050C3AF2EBCD31300EABD21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreenbaig.VibePlayerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = VibePlayer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F050C37E2EBCD31100EABD21 /* Build configuration list for PBXProject "VibePlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F050C3A52EBCD31300EABD21 /* Debug */,
+				F050C3A62EBCD31300EABD21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F050C3A72EBCD31300EABD21 /* Build configuration list for PBXNativeTarget "VibePlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F050C3A82EBCD31300EABD21 /* Debug */,
+				F050C3A92EBCD31300EABD21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F050C3AA2EBCD31300EABD21 /* Build configuration list for PBXNativeTarget "VibePlayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F050C3AB2EBCD31300EABD21 /* Debug */,
+				F050C3AC2EBCD31300EABD21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F050C3AD2EBCD31300EABD21 /* Build configuration list for PBXNativeTarget "VibePlayerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F050C3AE2EBCD31300EABD21 /* Debug */,
+				F050C3AF2EBCD31300EABD21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F050C37B2EBCD31100EABD21 /* Project object */;
+}
