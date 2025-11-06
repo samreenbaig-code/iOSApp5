@@ -81,7 +81,7 @@ VibePlayer/
 **Instructor:** Doug Jasper  
 **Student:** [Your Full Name]  
 **Date:** [Submission Date]  
-**GitHub Link:** ](https://github.com/samreenbaig-code/iOSApp5)(https://github.com/samreenbaig-code/iOSApp5)
+**GitHub Link:** ][(https://github.com/samreenbaig-code/iOSApp5)(https://github.com/samreenbaig-code/iOSApp5)](https://github.com/samreenbaig-code/iOSApp5)
 
 ---
 
